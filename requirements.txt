@@ -1,6 +1,18 @@
+#streamlit==1.37.1
+#SQLAlchemy==2.0.32
+#psycopg2-binary==2.9.9
+#python-dotenv==1.0.1
+#validators==0.28.3
+
+#alembic==1.13.2
+
 streamlit==1.37.1
 SQLAlchemy==2.0.32
 psycopg2-binary==2.9.9
 python-dotenv==1.0.1
 validators==0.28.3
-alembic==1.13.2
+# Forzar transitive deps a versiones probadas
+rich==13.7.1
+markdown-it-py==3.0.0
+mdurl==0.1.2
+Pygments==2.18.0
